@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "perf": "warn"
+  },
+  "rules": {
+    "no-console": "off",
+    "typescript/no-explicit-any": "off",
+    "typescript/no-extraneous-class": "off",
+    "typescript/consistent-type-imports": "warn",
+    "typescript/parameter-properties": "off",
+    "eslint/new-cap": "off",
+    "eslint/init-declarations": "off",
+    "eslint/no-magic-numbers": "off",
+    "eslint/sort-imports": "off",
+    "eslint/sort-keys": "off",
+    "eslint/func-style": "off",
+    "eslint/arrow-body-style": "off",
+    "unicorn/prefer-top-level-await": "off"
+  },
+  "ignorePatterns": ["dist", "node_modules", "coverage"]
+}
